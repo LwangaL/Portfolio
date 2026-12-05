@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Larry Lwanga’s engineering portfolio, featuring Java backend development, smart building IoT research, and application observability.">
+<title>Lawrence Kabira Lwanga | Engineering Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top"><a class="wordmark" href="#main">Lawrence Kabira Lwanga</a><nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="name">
+<div><p class="meta">Engineering portfolio</p><h1 id="name">Lawrence<br>Lwanga<span>.</span></h1></div>
+<div class="intro"><p class="track">Software Engineering · Automation · Data/ML/AI Engineering · DevOps · Systems</p><p>I build Java backends, experiment with real-world sensor data, and use observability tools to understand how applications behave.</p><a class="button" href="#work">Explore projects</a></div>
+</section>
+<section id="work" aria-labelledby="work-title">
+<h2 id="work-title">Projects</h2>
+<article class="featured" id="iot">
+<div class="feature-copy"><p class="meta">Machine learning research</p><h3>Smart Building IoT</h3><p>How does missing sensor data affect energy predictions, and which imputation strategy works best across different missingness scenarios?</p>
+<p class="stack">Python · pandas · scikit-learn</p>
+<details><summary>Read case study</summary><div class="case"> 
+    <p>I standardized timestamps and used outer joins to combine readings from sensors that reported at different times.</p><h4>Experiment and result</h4><p>I evaluated four imputation methods across 15 combinations of missingness type and rate. K-nearest neighbors performed best overall in my benchmark. I presented the study at the Metro State student conference.</p></div></details></div>
+<div class="research" aria-label="Research design"><p class="meta">Benchmark design</p><div class="metric"><strong>15</strong><span>missing-data<br>scenarios</span></div><div class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>3 missingness types × 5 rates</p></div>
+</article>
+<div class="cards">
+<article id="resale"><p class="meta">Backend engineering</p><h3>Resale Master</h3><p>Inventory and sales software for resellers to track stock, selling costs, and profitability.</p><p class="stack">Java · Spring Boot · PostgreSQL · Playwright</p><details><summary>Read case study</summary><div class="case"><h4>My contribution</h4><p>I led Java backend development on a four-person capstone team. I worked on inventory and sales services, including recording sales and updating stock quantities.</p><h4>Verification</h4><p>I used Playwright to exercise login, item creation, and item lookup flows in the React frontend.</p></div></details></article>
+<article id="petclinic"><p class="meta">DevOps and observability</p><h3>Spring PetClinic</h3><p>A monitoring setup for a Spring application that tracks availability and the experience of users loading its pages.</p><p class="stack">Spring Boot · Elastic · Kibana</p><details><summary>Read case study</summary><div class="case"><h4>My contribution</h4><p>I built a dashboard for page-load times, frontend and backend timing, and page views by route. I configured a synthetic HTTP monitor to check the application’s health endpoint every minute.</p><h4>Verification</h4><p>I verified the health checks and used real user monitoring data to examine page-load performance.</p></div></details></article>
+</div>
+</section>
+<section class="about" id="about"><h2>About me</h2><div><p>I’m a Computer Science graduate with experience in backend development, applied machine learning, and application monitoring.</p><p>As a manufacturing team lead, I led a 15-person team and used production data in daily tier meetings. I’ve also tutored pre-calculus and object-oriented programming in Python.</p></div></section>
+<section class="contact" id="contact"><div><p class="meta">Contact</p><h2>Let’s talk engineering.</h2></div><a class="button" href="mailto:lawrencelwanga.eng@outlook.com">Email Larry</a></section>
+</main>
+<footer class="wrap">Larry Lwanga · Engineering portfolio</footer>
+</body>
+</html>
