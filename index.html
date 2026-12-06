@@ -3,35 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Larry Lwanga’s engineering portfolio, featuring Java backend development, smart building IoT research, and application observability.">
+<meta name="description" content="Lawrence Lwanga’s engineering portfolio
+featuring built projects, articles, designs and research papers across technology, engineering and automation">
 <title>Lawrence Kabira Lwanga | Engineering Portfolio</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to Projects</a>
 <header class="wrap top"><a class="wordmark" href="#main">Lawrence Kabira Lwanga</a><nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 <main id="main" class="wrap">
-<section class="hero" aria-labelledby="name">
-<div><p class="meta">Engineering portfolio</p><h1 id="name">Lawrence<br>Lwanga<span>.</span></h1></div>
-<div class="intro"><p class="track">Software Engineering · Automation · Data/ML/AI Engineering · DevOps · Systems</p><p>I build Java backends, experiment with real-world sensor data, and use observability tools to understand how applications behave.</p><a class="button" href="#work">Explore projects</a></div>
+<section class="hero" aria-labelledby="intro-title">
+  <!-- EDIT: Use a single column so the introduction leads the page. -->
+  <div class="intro">
+    <p class="track">
+      Software Engineering · Automation · Data/ML/AI · DevOps
+    </p>
+
+    <h1 id="intro-title">
+      I build software products and automate workflows.
+    </h1>
+
+    <p>
+      I experiment with machine learning and use observability
+      to understand how systems behave in practice.
+    </p>
+
+    <a class="button" href="#work">Explore projects</a>
+  </div>
 </section>
 <section id="work" aria-labelledby="work-title">
 <h2 id="work-title">Projects</h2>
 <article class="featured" id="iot">
-<div class="feature-copy"><p class="meta">Machine learning research</p><h3>Smart Building IoT</h3><p>How does missing sensor data affect energy predictions, and which imputation strategy works best across different missingness scenarios?</p>
-<p class="stack">Python · pandas · scikit-learn</p>
-<details><summary>Read case study</summary><div class="case"> 
-    <p>I standardized timestamps and used outer joins to combine readings from sensors that reported at different times.</p><h4>Experiment and result</h4><p>I evaluated four imputation methods across 15 combinations of missingness type and rate. K-nearest neighbors performed best overall in my benchmark. I presented the study at the Metro State student conference.</p></div></details></div>
+<div class="feature-copy">
+  <p class="meta">Machine learning research</p>
+  <h3>Smart Building IoT</h3>
+
+  <!-- EDIT 1: Name the actual prediction target. -->
+  <p>
+    How do gaps in smart-building sensor data affect predictions of
+    refrigerator power? Our team compared seven ways to fill those gaps
+    and measured how each method affected prediction accuracy.
+  </p>
+
+  <p class="stack">Python · pandas · scikit-learn · fancyimpute</p>
+
+  <details>
+    <summary>Read case study</summary>
+    <div class="case">
+      <!-- EDIT 2: Describe your data preparation contribution. -->
+      <h4>My contribution</h4>
+      <p>
+        I standardized timestamps, removed rows with invalid timestamps,
+        and used outer joins to combine sensor CSVs. This kept readings
+        even when other sensors had no measurement at the same time.
+      </p>
+
+      <!-- EDIT 3: Describe the benchmark recorded in the notebook. -->
+      <h4>How we tested it</h4>
+      <p>
+        We simulated three missing-data patterns (MCAR, MAR, and MNAR)
+        at five settings from 10% to 50%. Across those 15 scenarios,
+        we used a decision tree to predict refrigerator power and
+        compared prediction error, R², and imputation runtime.
+      </p>
+
+      <!-- EDIT 4: Report the overall ranking and how it varied by pattern. -->
+      <h4>What we found</h4>
+      <p>
+        K-nearest neighbors ranked first overall in our benchmark.
+        SoftImpute ranked first for MAR and MNAR. We also built a heatmap
+        showing which method had the lowest normalized prediction error
+        in each scenario.
+      </p>
+    </div>
+  </details>
+  <p><a href="https://github.com/LwangaL/Data_Imputation_Strategies.git">View project on GitHub</a></p>
+</div>
 <div class="research" aria-label="Research design"><p class="meta">Benchmark design</p><div class="metric"><strong>15</strong><span>missing-data<br>scenarios</span></div><div class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>3 missingness types × 5 rates</p></div>
 </article>
 <div class="cards">
-<article id="resale"><p class="meta">Backend engineering</p><h3>Resale Master</h3><p>Inventory and sales software for resellers to track stock, selling costs, and profitability.</p><p class="stack">Java · Spring Boot · PostgreSQL · Playwright</p><details><summary>Read case study</summary><div class="case"><h4>My contribution</h4><p>I led Java backend development on a four-person capstone team. I worked on inventory and sales services, including recording sales and updating stock quantities.</p><h4>Verification</h4><p>I used Playwright to exercise login, item creation, and item lookup flows in the React frontend.</p></div></details></article>
+<article id="resale">
+  <p class="meta">Backend engineering</p>
+  <h3>Resale Master</h3>
+
+  <!-- EDIT 1: Explain what the app does for resellers. -->
+  <p>
+    A capstone application for resellers to track inventory, record sales,
+    and calculate profit after platform fees and shipping costs.
+  </p>
+
+  <p class="stack">Java 17 · Spring Boot · PostgreSQL · React</p>
+
+  <details>
+    <summary>Read case study</summary>
+    <div class="case">
+      <!-- EDIT 2: Describe your role and the backend work. -->
+      <h4>My contribution</h4>
+      <p>
+        I led Java backend development on a four-person team and worked on
+        the inventory and sales services. These services manage stock
+        quantities, record transactions, and retrieve sales history by item.
+      </p>
+
+      <h4>Market pricing</h4>
+      <p>
+        The project also includes an optional eBay Browse API integration
+        for looking up marketplace listing prices.
+      </p>
+    </div>
+  </details>
+
+  <!-- EDIT 3: Link to the public repository. -->
+  <p>
+    <a href="https://github.com/LwangaL/EBAY-RESALE-MASTER-">
+      View Resale Master on GitHub
+    </a>
+  </p>
+</article>
 <article id="petclinic"><p class="meta">DevOps and observability</p><h3>Spring PetClinic</h3><p>A monitoring setup for a Spring application that tracks availability and the experience of users loading its pages.</p><p class="stack">Spring Boot · Elastic · Kibana</p><details><summary>Read case study</summary><div class="case"><h4>My contribution</h4><p>I built a dashboard for page-load times, frontend and backend timing, and page views by route. I configured a synthetic HTTP monitor to check the application’s health endpoint every minute.</p><h4>Verification</h4><p>I verified the health checks and used real user monitoring data to examine page-load performance.</p></div></details></article>
 </div>
 </section>
-<section class="about" id="about"><h2>About me</h2><div><p>I’m a Computer Science graduate with experience in backend development, applied machine learning, and application monitoring.</p><p>As a manufacturing team lead, I led a 15-person team and used production data in daily tier meetings. I’ve also tutored pre-calculus and object-oriented programming in Python.</p></div></section>
-<section class="contact" id="contact"><div><p class="meta">Contact</p><h2>Let’s talk engineering.</h2></div><a class="button" href="mailto:lawrencelwanga.eng@outlook.com">Email Larry</a></section>
+<section class="about" id="about"><h2>About me</h2><div><p>
+  My work spans software engineering, machine learning, automation, and
+  DevOps, with a focus on building reliable, secure systems. The law of
+  requisite variety shapes my approach to engineering. A system needs
+  enough ways to respond to the range of conditions it will face, so I
+  pay close attention to how it behaves as those conditions change.
+  Reliability and continuous improvement are common threads in my work.
+  I design systems I can test and observe, then use what I learn to
+  decide what to improve next.
+</p></div></section>
+<section class="contact" id="contact"><div><p class="meta">Contact</p><h2>Let’s talk.</h2></div><a class="button" href="mailto:lawrencelwanga.eng@outlook.com">Email Lawrence</a></section>
 </main>
-<footer class="wrap">Larry Lwanga · Engineering portfolio</footer>
+<footer class="wrap">Lawrence Lwanga · Engineering portfolio</footer>
 </body>
 </html>
